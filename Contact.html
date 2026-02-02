@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact | Greenfield Academy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#fff;
+  color:#222;
+}
+
+/* NAVBAR */
+header {
+  background-color: #0f2f1f;
+  color: #fff;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+header h1 {
+  font-size: 22px;
+  margin-left: 70px;
+}
+nav{
+  margin-right: 70px;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 18px;
+  /* margin-right: 70px; */
+  font-size: 15px;
+}
+
+nav a.active {
+  color: #f4b400;
+  border-bottom: 2px solid #f4b400;
+}
+
+/* HERO */
+.hero{
+  background:#2e8b21;
+  color:#fff;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+/* CONTAINER */
+.container{
+  max-width:900px;
+  margin:40px auto;
+  padding:0 20px;
+}
+
+/* HEADERS */
+.section-title{
+  color:#2e8b21;
+  font-size:22px;
+  margin-bottom:8px;
+}
+
+.line{
+  height:3px;
+  background:#f4b400;
+  margin-bottom:20px;
+}
+
+/* FORM */
+form{
+  margin-bottom:40px;
+}
+
+label{
+  font-weight:bold;
+  display:block;
+  margin-bottom:5px;
+}
+
+input, textarea{
+  width:100%;
+  padding:12px;
+  margin-bottom:15px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+
+button{
+  background:#2e8b21;
+  color:#fff;
+  padding:12px 25px;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+/* INFO BOX */
+.info-box{
+  background:#e9f7ea;
+  border-left:4px solid #2e8b21;
+  padding:20px;
+  margin-bottom:40px;
+}
+
+.info-box p{
+  margin-bottom:10px;
+}
+
+/* LIST */
+ol{
+  padding-left:20px;
+}
+
+ol li{
+  margin-bottom:8px;
+}
+
+/* FOOTER */
+footer{
+  background:#0f2f1f;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+}
+
+footer a{
+  color:#f4b400;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+ <header>
+        <h1>Greenfield Academy</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a class="active" href="Contact.html">Contact</a>
+    <!-- <a href="#">About</a> -->
+    <!-- <a href="#">Contact</a> -->
+  </nav>
+    </header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Contact Us</h1>
+  <p>We’d love to hear from you</p>
+</section>
+
+<div class="container">
+
+  <!-- ADMISSIONS FORM -->
+  <h2 class="section-title">Admissions Inquiry</h2>
+  <div class="line"></div>
+
+  <p>Interested in enrolling your child at Greenfield Academy? Fill out the form below and our admissions team will contact you.</p>
+  <br>
+
+  <form>
+    <label>Parent / Guardian Name</label>
+    <input type="text" placeholder="Enter your name">
+
+    <label>Email Address</label>
+    <input type="email" placeholder="Enter your email">
+
+    <label>Your Message</label>
+    <textarea rows="5" placeholder="Tell us about your child and what grade they would be entering"></textarea>
+
+    <button>Send Inquiry</button>
+  </form>
+
+  <!-- CONTACT INFO -->
+  <div class="info-box">
+    <h2 class="section-title">Contact Information</h2>
+    <div class="line"></div>
+
+    <p><strong>Address:</strong> Brikama Town, West Coast Region, The Gambia</p>
+    <p><strong>Phone:</strong> +(220) 4567890</p>
+    <p><strong>Email:</strong> info@greenfieldacademy.gm</p>
+    <p><strong>WhatsApp:</strong> +(220) 4567890</p>
+  </div>
+
+  <!-- SCHOOL HOURS -->
+  <h2 class="section-title">School Hours</h2>
+  <div class="line"></div>
+
+  <p><strong>Monday – Friday:</strong> 8:00 AM – 3:00 PM</p>
+  <p><strong>Office Hours:</strong> 7:30 AM – 4:30 PM</p>
+  <p><strong>Weekends & Holidays:</strong> Closed</p>
+
+  <br>
+
+  <!-- ADMISSIONS PROCESS -->
+  <h2 class="section-title">Admissions Process</h2>
+  <div class="line"></div>
+
+  <ol>
+    <li>Submit inquiry form above</li>
+    <li>Schedule a campus visit</li>
+    <li>Complete application form</li>
+    <li>Entrance assessment (if applicable)</li>
+    <li>Receive admission decision</li>
+  </ol>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Greenfield Academy. All rights reserved.<br>
+  Follow us: <a href="#">Facebook</a> | <a href="#">Instagram</a>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About | Greenfield Academy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #fff;
+            color: #222;
+        }
+
+        /* NAVBAR */
+        header {
+            background-color: #0f2f1f;
+            color: #fff;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            font-size: 22px;
+            margin-left: 70px;
+        }
+
+        nav {
+            margin-right: 70px;
+        }
+
+        nav a {
+            color: #ddd;
+            text-decoration: none;
+            margin-left: 18px;
+            /* margin-right: 70px; */
+            font-size: 15px;
+        }
+
+        nav a.active {
+            color: #f4b400;
+  border-bottom: 2px solid #f4b400;
+           
+        }
+
+        /* HERO */
+        .hero {
+            background: #2e8b21;
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        /* CONTENT */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            color: #2e8b21;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .line {
+            height: 3px;
+            background: #f4b400;
+            margin-bottom: 20px;
+        }
+
+        .story {
+            display: flex;
+            flex-direction: column;
+            grid-template-columns: 300px 1fr;
+            gap: 20px;
+        }
+
+        .story img {
+            width: 300px;
+            border-radius: 6px;
+            height: 160px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        /* INFO BOX */
+        .info-box {
+            background: #e9f7ea;
+            border-left: 4px solid #2e8b21;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .info-box h2 {
+            color: #2e8b21;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0f2f1f;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width:768px) {
+            .story {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Greenfield Academy</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a class="active" href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <!-- <a href="#">About</a> -->
+            <!-- <a href="#">Contact</a> -->
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>About Greenfield Academy</h1>
+        <p>Our story, mission, and values</p>
+    </section>
+
+    <div class="container">
+
+        <h2 class="section-title">Our Story</h2>
+        <div class="line"></div>
+
+        <div class="story">
+            <!-- <img src="https://images.unsplash.com/photo-1596495578066-1aac1f8b8f6c" alt=""> -->
+            <img src="images/school.jpg" alt="">
+            <p>
+                Greenfield Academy was founded in 2015 by a group of educators who believed
+                that every child deserves access to quality education.
+                <br><br>
+                What started as a small school with just 50 students has grown into one of
+                the most respected educational institutions in the West Coast Region,
+                now serving over 850 students.
+            </p>
+        </div>
+
+        <h2 class="section-title" style="margin-top:40px;">Our Mission</h2>
+        <div class="line"></div>
+        <p>
+            To provide quality education that develops the whole child — academically,
+            socially, and morally — preparing them to be responsible citizens and
+            future leaders.
+        </p>
+
+        <h2 class="section-title" style="margin-top:40px;">Our Values</h2>
+        <div class="line"></div>
+        <ul>
+            <li><strong>Excellence</strong> – Highest standards in everything we do</li>
+            <li><strong>Integrity</strong> – Honesty and ethical behavior</li>
+            <li><strong>Respect</strong> – Valuing every individual</li>
+            <li><strong>Community</strong> – One school family</li>
+        </ul>
+
+        <h2 class="section-title" style="margin-top:40px;">Our Facilities</h2>
+        <div class="line"></div>
+        <ul>
+            <li>Modern classrooms</li>
+            <li>Computer laboratory</li>
+            <li>Science laboratory</li>
+            <li>Library and reading room</li>
+            <li>Sports field and playground</li>
+            <li>Cafeteria</li>
+        </ul>
+
+        <div class="info-box" style="margin-top: 40px;">
+            <!-- <h3>School Hours</h3> -->
+            <h2>School Hours</h2>
+            <div class="line"></div>
+            <p><strong>Monday – Friday:</strong> 8:00 AM – 3:00 PM</p>
+            <br>
+            <p><strong>Office Hours:</strong> 7:30 AM – 4:30 PM</p>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Greenfield Academy. All rights reserved.<br>
+        Follow us: Facebook | Instagram
+    </footer>
+
+</body>
+
+</html>
